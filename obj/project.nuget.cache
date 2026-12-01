@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "Au8hyqp79qg=",
+  "success": true,
+  "projectFilePath": "D:\\my project\\PasswordGen\\PasswordGen\\PasswordGen.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\johny\\.nuget\\packages\\microsoft.aspnetcore.app.internal.assets\\10.0.15\\microsoft.aspnetcore.app.internal.assets.10.0.15.nupkg.sha512"
+  ],
+  "logs": []
+}
