@@ -4,14 +4,11 @@ using System.Reflection;
 
 var builder = WebApplication.CreateBuilder(args);
 
-// Подключаем REST API контроллеры
 builder.Services.AddControllers();
 
-// Подключаем Swagger для документации API
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen(options =>
 {
-    // Подключаем XML-документацию из комментариев в коде
     var xmlFile = $"{Assembly.GetExecutingAssembly().GetName().Name}.xml";
     var xmlPath = Path.Combine(AppContext.BaseDirectory, xmlFile);
     if (File.Exists(xmlPath))
@@ -20,7 +17,6 @@ builder.Services.AddSwaggerGen(options =>
     }
 });
 
-// Подключаем Blazor Server
 builder.Services.AddRazorComponents()
     .AddInteractiveServerComponents();
 
@@ -40,7 +36,6 @@ app.UseHttpsRedirection();
 app.UseStaticFiles();
 app.UseAntiforgery();
 
-// Включаем Swagger и Swagger UI
 if (app.Environment.IsDevelopment())
 {
     app.UseSwagger();
